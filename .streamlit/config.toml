@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#ad3f62"
+backgroundColor = "#fff7f9"
+secondaryBackgroundColor = "#f8e9ee"
+textColor = "#3e2631"
+borderColor = "#e9c3cf"
+linkColor = "#92364f"
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+baseRadius = "1rem"
+buttonRadius = "0.75rem"
+showWidgetBorder = true
