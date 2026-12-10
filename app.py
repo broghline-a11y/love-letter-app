@@ -28,7 +28,7 @@ secret_code = setting("LOVE_LETTER_SECRET_CODE")
 recipient_name = setting("LOVE_LETTER_RECIPIENT_NAME", "Rihanna") or "Rihanna"
 shared_memory = setting("LOVE_LETTER_SHARED_MEMORY")
 personal_line = setting("LOVE_LETTER_PERSONAL_LINE")
-sign_off = setting("LOVE_LETTER_SIGN_OFF", "Me") or "Me"
+sign_off = setting("LOVE_LETTER_SIGN_OFF", "Broghline") or "Broghline"
 
 st.session_state.setdefault("unlocked", False)
 st.session_state.setdefault("unlock_error", "")
@@ -115,15 +115,15 @@ else:
         )
     elif page == "The song":
         st.subheader("A song to stay with for a moment")
-        st.write("luther (with sza) — Kendrick Lamar, SZA")
+        st.write("Happy Birthday — Busy Signal")
         st.iframe(
-            "https://open.spotify.com/embed/track/2CGNAOSuO1MEFCbBRgUzjd",
+            "https://open.spotify.com/embed/track/0nlERwr8m4Ks1RYYuTVm0C",
             height=152,
-            alt="Spotify player for luther by Kendrick Lamar and SZA",
+            alt="Spotify player for Happy Birthday by Busy Signal",
         )
         st.link_button(
             "Open in Spotify",
-            "https://open.spotify.com/track/2CGNAOSuO1MEFCbBRgUzjd",
+            "https://open.spotify.com/track/0nlERwr8m4Ks1RYYuTVm0C",
         )
     elif page == "The letter":
         st.subheader("A letter, from my heart 💌")

@@ -2,6 +2,12 @@
 
 A personalized birthday letter app built with Streamlit.
 
+## Share
+
+[Open the birthday keepsake](https://love-letter-app-7mcyxkn7u9kwaon2dyl37g.streamlit.app/) or scan this QR code:
+
+![QR code that opens the birthday keepsake](assets/share-qr.png)
+
 ## Run locally
 
 1. Install the dependencies with `pip install -r requirements.txt`.
